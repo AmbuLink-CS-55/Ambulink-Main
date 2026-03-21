@@ -3,9 +3,9 @@
 .turbo
 dist
 .dist
-.env
 node_modules
 .expo
 apps/backend/test-results
 ambulink-booking-media/
 apps/backend/booking-media/
+config.bat
