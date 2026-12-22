@@ -8,8 +8,8 @@
   ],
   "scripts": {
     "env:sync": "node tools/env-sync.js",
-    "dev": "node init && npm run env:sync && turbo run dev --ui=tui --parallel",
-    "build": "node init && turbo run build",
+    "dev": "npm run env:sync && turbo run dev --ui=tui --parallel",
+    "build": "turbo run build",
     "lint": "turbo run lint",
     "lint:fix": "turbo run lint:fix",
     "format": "turbo run format",
